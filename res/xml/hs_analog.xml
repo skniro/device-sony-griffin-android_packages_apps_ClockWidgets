@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider android:minWidth="@dimen/min_analog_widget_size" android:minHeight="@dimen/min_analog_widget_size" android:updatePeriodMillis="0" android:initialLayout="@layout/homescreen_clock_analog" android:previewImage="@drawable/preview_analog" android:resizeMode="horizontal|vertical" android:minResizeWidth="@dimen/min_analog_widget_size" android:minResizeHeight="@dimen/min_analog_widget_size" android:previewLayout="@layout/homescreen_clock_analog_plain_preview"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

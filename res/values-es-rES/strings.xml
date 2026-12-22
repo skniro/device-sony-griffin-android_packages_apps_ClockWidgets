@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Widgets de reloj</string>
+    <string name="sony_clock_thin">Reloj digital 3</string>
+    <string name="subtitle_analog_clock">Reloj analógico</string>
+    <string name="subtitle_plain_digital_clock">Reloj digital 1</string>
+    <string name="subtitle_vert_digital_clock_sony">Reloj digital 2</string>
+</resources>

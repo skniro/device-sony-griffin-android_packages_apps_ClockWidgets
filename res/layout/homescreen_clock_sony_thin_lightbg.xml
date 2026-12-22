@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_gravity="center" android:id="@id/clock_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layoutDirection="ltr" style="@style/HighLight"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" android:layoutDirection="ltr">
+        <TextClock android:textColor="@color/theme_color_dark" android:id="@id/hour" android:layout_centerVertical="true" style="@style/HSHourThinTextStyleNoShadow" />
+        <TextClock android:textColor="@color/theme_color_dark" android:id="@id/minute" android:layout_centerVertical="true" android:layout_toEndOf="@id/hour" style="@style/HSMinuteThinTextStyleNoShadow" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/ampmdate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/time" android:layout_centerHorizontal="true">
+        <TextClock android:textColor="@color/theme_color_dark" android:id="@id/ampm" android:visibility="gone" android:layout_alignParentStart="true" style="@style/HSCondAmPmTextStyleNoShadow" />
+        <TextClock android:textColor="@color/theme_color_dark" android:id="@id/date" android:layout_toEndOf="@id/ampm" style="@style/HSCondDateTextStyleNoShadow" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/alarm" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/ampmdate" android:layout_centerHorizontal="true" android:layoutDirection="locale">
+        <ImageView android:id="@id/alarmicon" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_margin="@dimen/alarm_icon_margin" android:src="@drawable/alarm_icon_lightbg" android:scaleType="fitCenter" />
+        <TextView android:textColor="@color/theme_color_dark" android:id="@id/alarmtext" style="@style/HSCondensedAMPMDateTextStyleNoShadow" />
+    </LinearLayout>
+</RelativeLayout>

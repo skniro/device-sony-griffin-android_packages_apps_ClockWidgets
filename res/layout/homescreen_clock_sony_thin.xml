@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_gravity="center" android:id="@id/clock_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layoutDirection="ltr" style="@style/HighLight"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" android:layoutDirection="ltr">
+        <TextClock android:textColor="@color/theme_color" android:id="@id/hour" android:layout_centerVertical="true" style="@style/HSHourThinTextStyle" />
+        <TextClock android:textColor="@color/theme_color" android:id="@id/minute" android:layout_centerVertical="true" android:layout_toEndOf="@id/hour" style="@style/HSMinuteThinTextStyle" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/ampmdate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/time" android:layout_centerHorizontal="true">
+        <TextClock android:textColor="@color/theme_color" android:id="@id/ampm" android:visibility="gone" android:layout_alignParentStart="true" style="@style/HSCondAmPmTextStyle" />
+        <TextClock android:textColor="@color/theme_color" android:id="@id/date" android:layout_toEndOf="@id/ampm" style="@style/HSCondDateTextStyle" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/alarm" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/ampmdate" android:layout_centerHorizontal="true" android:layoutDirection="locale">
+        <ImageView android:id="@id/alarmicon" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_margin="@dimen/alarm_icon_margin" android:src="@drawable/alarm_icon" android:scaleType="fitCenter" />
+        <TextView android:textColor="@color/theme_color" android:id="@id/alarmtext" style="@style/HSCondensedAMPMDateTextStyle" />
+    </LinearLayout>
+</RelativeLayout>

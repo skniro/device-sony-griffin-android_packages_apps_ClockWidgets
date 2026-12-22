@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="hs_arabic_clock_digits_size">80.0dip</dimen>
+    <dimen name="hs_arabic_clock_digits_size_land">72.0dip</dimen>
+    <dimen name="hs_arabic_date_text_size">16.0dip</dimen>
+    <dimen name="hs_arabic_vert_clock_digits_size">124.0dip</dimen>
+    <dimen name="hs_arabic_vert_clock_margin_bottom">-36.0dip</dimen>
+    <dimen name="hs_arabic_vert_hour_margin_top">-40.0dip</dimen>
+    <dimen name="hs_arabic_vert_minute_margin_top">-40.0dip</dimen>
+    <dimen name="hs_bengali_clock_digits_size">64.0dip</dimen>
+    <dimen name="hs_bengali_clock_digits_size_land">60.0dip</dimen>
+    <dimen name="hs_bengali_vert_clock_digits_size">110.0dip</dimen>
+    <dimen name="hs_bengali_vert_clock_digits_size_land">90.0dip</dimen>
+    <dimen name="hs_clock_digits_size">70.0dip</dimen>
+    <dimen name="hs_clock_digits_size_land">60.0dip</dimen>
+    <dimen name="hs_clock_digits_size_plain">60.0dip</dimen>
+    <dimen name="hs_clock_digits_size_plain_land">60.0dip</dimen>
+    <dimen name="hs_date_text_size">15.0sp</dimen>
+    <dimen name="hs_marathi_clock_digits_size">65.0dip</dimen>
+    <dimen name="hs_marathi_clock_digits_size_land">50.0dip</dimen>
+    <dimen name="hs_marathi_vert_clock_digits_size">110.0dip</dimen>
+    <dimen name="hs_marathi_vert_clock_digits_size_land">80.0dip</dimen>
+    <dimen name="hs_vert_clock_digits_size">100.0dip</dimen>
+    <dimen name="hs_vert_clock_digits_size_land">80.0dip</dimen>
+</resources>

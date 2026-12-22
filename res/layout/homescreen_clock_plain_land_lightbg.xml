@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@android:id/background" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_gravity="center" android:id="@id/clock_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layoutDirection="ltr" style="@style/HighLight">
+        <RelativeLayout android:id="@id/time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_centerHorizontal="true">
+            <RelativeLayout android:id="@id/digits_part" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layoutDirection="ltr">
+                <TextClock android:textColor="@color/theme_color_dark" android:id="@id/hour" android:layout_alignParentTop="true" style="@style/HSPlainTimeTextStyleLandNoShadow" />
+                <TextClock android:textColor="@color/theme_color_dark" android:id="@id/minute" android:visibility="gone" android:layout_toRightOf="@id/hour" android:layout_alignBaseline="@id/hour" style="@style/HSPlainTimeTextStyleLandNoShadow" />
+            </RelativeLayout>
+            <TextClock android:textColor="@color/theme_color_dark" android:id="@id/ampm" android:visibility="gone" android:layout_alignTop="@id/digits_part" android:layout_toEndOf="@id/digits_part" style="@style/HSAmPmTextStylePlainLandNoShadow" />
+        </RelativeLayout>
+        <TextClock android:textColor="@color/theme_color_dark" android:id="@id/date" android:layout_below="@id/time" android:layout_centerHorizontal="true" style="@style/HSDateTextStylePlainNoShadow" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/alarm" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/date" android:layout_centerHorizontal="true" android:layoutDirection="locale">
+            <ImageView android:id="@id/alarmicon" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_margin="@dimen/alarm_icon_margin" android:src="@drawable/alarm_icon_lightbg" android:scaleType="fitCenter" />
+            <TextView android:textColor="@color/theme_color_dark" android:id="@id/alarmtext" style="@style/HSDateAlarmTextStyleNoShadow" />
+        </LinearLayout>
+    </RelativeLayout>
+</FrameLayout>

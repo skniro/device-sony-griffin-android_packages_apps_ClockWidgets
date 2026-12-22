@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Сәгать виджетлары</string>
+    <string name="initial_date_format_home_screen">MMMM d, EEEE</string>
+    <string name="initial_vert_date_format_home_screen">MMM d, EEE</string>
+    <string name="sony_clock_thin">Sony сәгате 2</string>
+    <string name="subtitle_analog_clock">Уклы сәгать</string>
+    <string name="subtitle_plain_digital_clock">Санлы сәгать</string>
+    <string name="subtitle_vert_digital_clock_sony">Sony сәгате</string>
+</resources>

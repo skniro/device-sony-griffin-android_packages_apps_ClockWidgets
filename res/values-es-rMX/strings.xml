@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="initial_date_format_home_screen">"EEEE, d 'de' MMMM"</string>
+    <string name="initial_vert_date_format_home_screen">"EEE d 'de' MMM"</string>
+</resources>

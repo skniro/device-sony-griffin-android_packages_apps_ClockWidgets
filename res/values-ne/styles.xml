@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="HSMinuteThinTextStyle" parent="@style/WrapContent">
+        <item name="android:visibility">gone</item>
+    </style>
+    <style name="LightTimeTextStyle" parent="@style/TimeShadow">
+        <item name="android:textStyle">normal</item>
+        <item name="android:fontFamily">x-sst-light</item>
+    </style>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/clock_date" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/HighLight"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <AnalogClock android:id="@id/analog_appwidget" android:layout_width="fill_parent" android:layout_height="wrap_content" android:dial="@drawable/analog_clock_dial_lightbg" android:hand_hour="@drawable/analog_clock_hour_lightbg" android:hand_minute="@drawable/analog_clock_minute_lightbg" />
+    <TextClock android:textColor="@color/theme_color_dark" android:layout_gravity="center" android:id="@id/date" android:visibility="gone" style="@style/HSDateAlarmTextStyleNoShadow" />
+    <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:id="@id/alarm" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/alarmicon" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_margin="@dimen/alarm_icon_margin" android:src="@drawable/alarm_icon_lightbg" android:scaleType="fitCenter" />
+        <TextView android:textColor="@color/theme_color_dark" android:id="@id/alarmtext" style="@style/HSDateAlarmTextStyleNoShadow" />
+    </LinearLayout>
+</LinearLayout>

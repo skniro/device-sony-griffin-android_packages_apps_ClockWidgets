@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="initial_date_format_home_screen">M月d日EEEE</string>
+    <string name="initial_vert_date_format_home_screen">M月d日EEE</string>
+</resources>

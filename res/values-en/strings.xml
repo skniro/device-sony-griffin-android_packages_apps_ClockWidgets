@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="initial_date_format_home_screen">EEEE d MMMM</string>
+    <string name="initial_vert_date_format_home_screen">EEE d MMM</string>
+    <string name="subtitle_analog_clock">Analogue clock</string>
+</resources>

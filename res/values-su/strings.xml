@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Widget jam</string>
+    <string name="initial_date_format_home_screen">EEEE, d MMMM</string>
+    <string name="initial_vert_date_format_home_screen">EEE, d MMM</string>
+    <string name="sony_clock_thin">Jam Sony 2</string>
+    <string name="subtitle_analog_clock">Jam analog</string>
+    <string name="subtitle_plain_digital_clock">Jam digital</string>
+    <string name="subtitle_vert_digital_clock_sony">Jam Sony</string>
+</resources>

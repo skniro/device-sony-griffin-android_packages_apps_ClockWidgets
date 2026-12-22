@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="dimen" name="hs_ampm_margin_top_land">@dimen/hs_arabic_ampm_margin_top_land</item>
+    <item type="dimen" name="hs_clock_digits_size">@dimen/hs_arabic_clock_digits_size</item>
+    <item type="dimen" name="hs_clock_digits_size_land">@dimen/hs_arabic_clock_digits_size_land</item>
+    <item type="dimen" name="hs_clock_digits_size_plain_land">@dimen/hs_arabic_clock_digits_size_land</item>
+    <item type="dimen" name="hs_clock_margin_bottom_land">@dimen/hs_arabic_clock_margin_bottom_land</item>
+    <item type="dimen" name="hs_clock_margin_top_plain_land">@dimen/hs_arabic_clock_margin_top_land</item>
+    <item type="dimen" name="hs_date_text_size">@dimen/hs_arabic_date_text_size</item>
+    <item type="dimen" name="hs_vert_clock_digits_size">@dimen/hs_arabic_vert_clock_digits_size</item>
+    <item type="dimen" name="hs_vert_clock_digits_size_land">@dimen/hs_arabic_vert_clock_digits_size_land</item>
+    <item type="dimen" name="hs_vert_clock_margin_bottom">@dimen/hs_arabic_vert_clock_margin_bottom</item>
+    <item type="dimen" name="hs_vert_clock_margin_bottom_land">@dimen/hs_arabic_vert_clock_margin_bottom_land</item>
+    <item type="dimen" name="hs_vert_hour_margin_top">@dimen/hs_arabic_vert_hour_margin_top</item>
+    <item type="dimen" name="hs_vert_hour_margin_top_land">@dimen/hs_arabic_vert_hour_margin_top_land</item>
+    <item type="dimen" name="hs_vert_minute_margin_top">@dimen/hs_arabic_vert_minute_margin_top</item>
+    <item type="dimen" name="hs_vert_minute_margin_top_land">@dimen/hs_arabic_vert_minute_margin_top_land</item>
+    <item type="dimen" name="sc_ampm_margin_top">@dimen/sc_arabic_ampm_margin_top</item>
+    <item type="dimen" name="sc_clock_digits_size">@dimen/sc_arabic_clock_digits_size</item>
+    <item type="dimen" name="sc_clock_margin_bottom">@dimen/sc_arabic_clock_margin_bottom</item>
+    <item type="dimen" name="sc_clock_margin_top">@dimen/sc_arabic_clock_margin_top</item>
+    <item type="dimen" name="sc_date_text_size">@dimen/sc_arabic_date_text_size</item>
+</resources>

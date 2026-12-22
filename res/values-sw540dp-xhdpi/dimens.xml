@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="hs_ampm_margin_top">-3.0dip</dimen>
+    <dimen name="hs_arabic_clock_digits_size">74.0dip</dimen>
+    <dimen name="hs_arabic_clock_digits_size_land">43.0dip</dimen>
+    <dimen name="hs_arabic_date_text_size">15.0dip</dimen>
+    <dimen name="hs_arabic_vert_clock_digits_size">126.0dip</dimen>
+    <dimen name="hs_arabic_vert_clock_margin_bottom">-38.0dip</dimen>
+    <dimen name="hs_arabic_vert_hour_margin_top">-41.0dip</dimen>
+    <dimen name="hs_bengali_clock_digits_size">61.0dip</dimen>
+    <dimen name="hs_bengali_clock_digits_size_land">43.0dip</dimen>
+    <dimen name="hs_bengali_vert_clock_digits_size_land">78.0dip</dimen>
+    <dimen name="hs_bengali_vert_clock_margin_bottom">-18.0dip</dimen>
+    <dimen name="hs_bengali_vert_hour_margin_top">-40.0dip</dimen>
+    <dimen name="hs_bengali_vert_minute_margin_top">-38.0dip</dimen>
+    <dimen name="hs_clock_digits_size">65.0dip</dimen>
+    <dimen name="hs_clock_digits_size_land">44.0dip</dimen>
+    <dimen name="hs_clock_digits_size_plain">59.0dip</dimen>
+    <dimen name="hs_clock_digits_size_plain_land">43.5dip</dimen>
+    <dimen name="hs_clock_margin_bottom">-12.0dip</dimen>
+    <dimen name="hs_clock_margin_top_plain">-19.0dip</dimen>
+    <dimen name="hs_marathi_clock_digits_size_land">40.0dip</dimen>
+    <dimen name="hs_marathi_vert_clock_digits_size">103.0dip</dimen>
+    <dimen name="hs_marathi_vert_clock_digits_size_land">76.0dip</dimen>
+    <dimen name="hs_marathi_vert_clock_margin_bottom">-11.0dip</dimen>
+    <dimen name="hs_marathi_vert_hour_margin_top">-40.0dip</dimen>
+    <dimen name="hs_marathi_vert_minute_margin_top">-38.0dip</dimen>
+    <dimen name="hs_min_time_font_size">44.0dip</dimen>
+    <dimen name="hs_vert_clock_digits_size_land">72.0dip</dimen>
+    <dimen name="hs_vert_clock_margin_bottom">-13.0dip</dimen>
+    <dimen name="hs_vert_hour_margin_top">-34.0dip</dimen>
+    <dimen name="hs_vert_hour_margin_top_land">-24.0dip</dimen>
+    <dimen name="hs_vert_minute_margin_top">-27.0dip</dimen>
+    <dimen name="hs_vert_minute_margin_top_land">-19.0dip</dimen>
+</resources>
